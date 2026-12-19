@@ -81,7 +81,7 @@ When servers are configured to receive updates via SSH, this username will be cr
 In order for client configs to be updated via SSH, facileManager needs a 2048-bit passwordless key pair generated. Without this key pair, clients cannot use the SSH update method. Click the 'Generate' button to have facileManager automatically generate the necessary key pair.
 
 ### Image Branding
-Add your own image to brand facileManager. This image will be used on the login screen, navigation header, and automated e-mails. You need to manually add it to the document root on the web server and specify the relative URI path.
+Add your own image to brand facileManager. This image will be used on the login screen, navigation header, and automated e-mails. You can specify a complete URL, manually add it to the document root on the web server and specify the relative URI path, or use the form to upload your image.
 
 ### Enable Maintenance Mode
 Only users with Super Admin or Module Management privileges are able to authenticate. This is useful during application upgrades.

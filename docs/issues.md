@@ -13,7 +13,7 @@ You can help us improve this project by accurately describing defects. To that e
 
 1. Please read and follow the [Contributors Guide](https://github.com/facileManager/facileManager/blob/master/.github/CONTRIBUTING.md). 
 2. Provide useful detail to reproduce your issue. "Doesn't work" or "not working" is not a valid report.
-3. If an issue is unclear or needs further information, it will be labeled with `awaiting-user`.
+3. If an issue is unclear or needs further information, it will be labeled with `awaiting-op-response`.
 4. Inactive issues will be handled by the github-actions bot.
 
 ## Submitting an issue
