@@ -79,6 +79,10 @@ If your database is optionally secured with SSL then you can specify the certifi
     $__FM_CONFIG['db']['cipher'] = null;
     ```
 
+## Additional settings
+#### `$__FM_CONFIG['encryption_key']`
+> Encryption key used to encrypt sensitive data before it's added to the database. The installer will generate a random key or you can manually generate a random key with: `php -r 'echo bin2hex(random_bytes(32)), PHP_EOL;'`
+
 ## Disable Features
 Sometimes it may be necessary to disable a feature (or functional check) based on your environment.
 
